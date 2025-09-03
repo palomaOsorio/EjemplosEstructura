@@ -1,0 +1,14 @@
+/home/paloma/Documentos/listaEnlaces/bin/Debug/net9.0/listaEnlaces
+/home/paloma/Documentos/listaEnlaces/bin/Debug/net9.0/listaEnlaces.deps.json
+/home/paloma/Documentos/listaEnlaces/bin/Debug/net9.0/listaEnlaces.runtimeconfig.json
+/home/paloma/Documentos/listaEnlaces/bin/Debug/net9.0/listaEnlaces.dll
+/home/paloma/Documentos/listaEnlaces/bin/Debug/net9.0/listaEnlaces.pdb
+/home/paloma/Documentos/listaEnlaces/obj/Debug/net9.0/listaEnlaces.GeneratedMSBuildEditorConfig.editorconfig
+/home/paloma/Documentos/listaEnlaces/obj/Debug/net9.0/listaEnlaces.AssemblyInfoInputs.cache
+/home/paloma/Documentos/listaEnlaces/obj/Debug/net9.0/listaEnlaces.AssemblyInfo.cs
+/home/paloma/Documentos/listaEnlaces/obj/Debug/net9.0/listaEnlaces.csproj.CoreCompileInputs.cache
+/home/paloma/Documentos/listaEnlaces/obj/Debug/net9.0/listaEnlaces.dll
+/home/paloma/Documentos/listaEnlaces/obj/Debug/net9.0/refint/listaEnlaces.dll
+/home/paloma/Documentos/listaEnlaces/obj/Debug/net9.0/listaEnlaces.pdb
+/home/paloma/Documentos/listaEnlaces/obj/Debug/net9.0/listaEnlaces.genruntimeconfig.cache
+/home/paloma/Documentos/listaEnlaces/obj/Debug/net9.0/ref/listaEnlaces.dll
